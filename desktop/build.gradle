@@ -1,0 +1,7 @@
+application {
+    mainClass = 'ru.samsung.spacecleaner.DesktopLauncher'
+}
+
+tasks.named('run', JavaExec) {
+    workingDir = rootProject.file('assets')
+}
